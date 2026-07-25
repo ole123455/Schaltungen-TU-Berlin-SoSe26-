@@ -1,6 +1,7 @@
 # Liste an Schaltungen
 
 ## Analoge Grungschaltungen
+Transmission Gate: https://is.gd/pXw5SC  
 n-Mosfet mit p-Mos-Stromquellen-Last: https://www.falstad.com/s.php?s=MBc1Uo  
 Differenzstufe mit (pMos) Stromspiegel Last: https://www.falstad.com/s.php?s=3tYJgG  
 
