@@ -20,5 +20,4 @@ Invertierender Integrierer: https://www.falstad.com/s.php?s=IIDEnP
 ## OPV Aufbau
 Miller OPV in MOS Technik: https://www.falstad.com/s.php?s=iPnp4Y  
 Miller OPV in Bipolar Technik: https://www.falstad.com/s.php?s=JhdoLD  
-
-
+Mos und Bipolar OPV als schaltsymbol: https://www.falstad.com/s.py?s=aBf9zS
